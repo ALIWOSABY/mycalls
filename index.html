@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyCalls - Your Team Smarter and Faster with AI</title>
+
+    <!-- Fonts -->
+    <!-- IBM Plex Sans Arabic Font for both languages -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style-index.css" />
+  </head>
+  <body>
+    <!-- Side Strips -->
+    <div class="side-strip left"></div>
+    <div class="side-strip right"></div>
+    <div class="bottom-strip"></div>
+
+    <!-- Background Animation -->
+    <div class="bg-animation">
+      <div class="floating-shape shape-1"></div>
+      <div class="floating-shape shape-2"></div>
+      <div class="floating-shape shape-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div class="header-content">
+        <a href="index.html" class="logo">
+          <img src="image/logo.PNG" alt="MyCalls" />
+        </a>
+
+        <nav class="nav-menu">
+          <a href="index.html" class="nav-item active" data-key="nav_home"
+            >Home</a
+          >
+          <a href="about.html" class="nav-item" data-key="nav_how"
+            >How It Works</a
+          >
+          <a href="team.html" class="nav-item" data-key="nav_team">Team</a>
+          <a href="features.html" class="nav-item" data-key="nav_features"
+            >Features</a
+          >
+          <a href="blog.php" class="nav-item" data-key="nav_blog"
+            >MyCalls Space</a
+          >
+          <a href="contact.html" class="nav-item" data-key="nav_contact"
+            >Contact</a
+          >
+        </nav>
+
+        <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="header-actions">
+          <button class="lang-btn" onclick="toggleLanguage()">
+            <i class="fas fa-globe"></i>
+            <span id="currentLang">AR</span>
+          </button>
+
+          <button
+            class="header-cta"
+            onclick="openModal('free_trial')"
+            data-key="cta_try"
+          >
+            Try Free Now
+          </button>
+
+          <button class="cart-btn" onclick="openCartModal()">
+            <i class="fas fa-users cart-icon"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-nav" id="mobileNav">
+        <a href="index.html" class="mobile-nav-item active" data-key="nav_home"
+          >Home</a
+        >
+        <a href="about.html" class="mobile-nav-item" data-key="nav_how"
+          >How It Works</a
+        >
+        <a href="team.html" class="mobile-nav-item" data-key="nav_team">Team</a>
+        <a href="features.html" class="mobile-nav-item" data-key="nav_features"
+          >Features</a
+        >
+        <a href="blog.php" class="mobile-nav-item" data-key="nav_blog"
+          >MyCalls Space</a
+        >
+        <a href="contact.html" class="mobile-nav-item" data-key="nav_contact"
+          >Contact</a
+        >
+        <button
+          class="mobile-nav-item mobile-cta"
+          onclick="openModal('free_trial')"
+          data-key="cta_try"
+        >
+          Try Free Now
+        </button>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="hero-title-line1" data-key="hero_title_1"
+            >Your Team Smarter and Faster</span
+          >
+          <span class="hero-title-line2" data-key="hero_title_2"
+            >with Artificial Intelligence</span
+          >
+        </h1>
+        <p class="hero-subtitle" data-key="hero_subtitle">
+          Virtual AI call employees working 24/7 as experts in your field
+        </p>
+
+        <div class="hero-buttons">
+          <button
+            class="btn-primary"
+            onclick="openModal('free_trial')"
+            data-key="btn_start"
+          >
+            Start Your Trial Now
+          </button>
+          <button
+            class="btn-primary btn-secondary"
+            onclick="openModal('consultation')"
+            data-key="btn_consultation"
+          >
+            Get Free Consultation
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+      <h2 class="team-title" data-key="team_title">Meet Your Virtual Team</h2>
+      <p class="team-subtitle" data-key="team_subtitle">
+        Choose the experts that fit your business needs
+      </p>
+
+      <!-- Hover Details Panel (Desktop Only) -->
+      <!-- <div class="hover-details-panel" id="hoverDetailsPanel">
+        <div class="hover-details-avatar">
+          <span class="avatar-bg" id="hoverDetailsAvatar"></span>
+        </div>
+        <h3 class="hover-details-name" id="hoverDetailsName"></h3>
+        <p class="hover-details-role" id="hoverDetailsRole"></p>
+        <p class="hover-details-description" id="hoverDetailsDescription"></p>
+        <div class="hover-details-actions">
+          <button
+            class="hover-details-btn"
+            id="hoverDetailsHireBtn"
+            data-key="btn_hire"
+          >
+            Hire Now
+          </button>
+          <button
+            class="hover-details-btn secondary"
+            id="hoverDetailsAddBtn"
+            data-key="btn_add"
+          >
+            Add to Team
+          </button>
+          <button
+            class="hover-details-btn audio"
+            id="hoverDetailsAudioBtn"
+            data-key="btn_listen"
+          >
+            🎧 Listen to Experience
+          </button>
+        </div>
+      </div> -->
+
+      <div class="team-grid" id="teamGrid">
+        <!-- Team cards will be generated by JS -->
+      </div>
+    </section>
+
+    <!-- Value Section -->
+    <section class="value-section">
+      <h2 class="value-title" data-key="value_title">Why Choose MyCalls?</h2>
+
+      <div class="value-grid">
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3 data-key="value_1_title">Increase Your Profits</h3>
+          <p data-key="value_1_desc">
+            With MyCalls you won't miss any call, ensuring professional
+            communication that increases your team's efficiency and enhances its
+            success.
+          </p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3 data-key="value_2_title">Save Your Time</h3>
+          <p data-key="value_2_desc">
+            A virtual team that works 24/7 non-stop, saving you time to focus on
+            business growth and strategic decisions.
+          </p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-coins"></i>
+          </div>
+          <h3 data-key="value_3_title">Reduce Your Costs</h3>
+          <p data-key="value_3_desc">
+            Lower cost than hiring a full team, with no monthly salaries or
+            additional benefits while maintaining the same efficiency and
+            quality.
+          </p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-smile"></i>
+          </div>
+          <h3 data-key="value_4_title">Increase Customer Satisfaction</h3>
+          <p data-key="value_4_desc">
+            Instant response and excellent service in multiple languages,
+            improving customer experience and increasing loyalty.
+          </p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-globe"></i>
+          </div>
+          <h3 data-key="value_5_title">Speaks 32 Languages</h3>
+          <p data-key="value_5_desc">
+            Understands different languages and dialects, interacts with
+            customer emotions and needs, while preserving past experiences to
+            enhance future experience.
+          </p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3 data-key="value_6_title">Security and Reliability</h3>
+          <p data-key="value_6_desc">
+            High protection for your customer data with privacy assurance and
+            compliance with international security standards, and stable
+            performance that never stops.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modals -->
+    <!-- Audio Modal -->
+    <div
+      class="audio-modal-overlay"
+      id="audioModal"
+      onclick="closeAudioModal(event)"
+    >
+      <div class="audio-modal-content">
+        <div class="audio-modal-header">
+          <button class="audio-modal-close" onclick="closeAudioModal()">
+            &times;
+          </button>
+          <div class="audio-modal-avatar">
+            <span class="avatar-bg" id="audioModalAvatar"></span>
+          </div>
+          <h2 class="audio-modal-name" id="audioModalName"></h2>
+          <p class="audio-modal-role" id="audioModalRole"></p>
+        </div>
+
+        <div class="audio-modal-body">
+          <h3 class="audio-experience-title" data-key="audio_title">
+            🎧 Custom Audio Experience
+          </h3>
+          <p class="audio-description" id="audioModalDescription"></p>
+
+          <div class="audio-controls">
+            <button
+              class="main-play-btn"
+              id="mainPlayBtn"
+              onclick="toggleAudioPlayback()"
+            >
+              ▶️
+            </button>
+            <div class="audio-status" id="audioStatus" data-key="audio_status">
+              Click to Listen
+            </div>
+            <div class="audio-progress">
+              <div class="audio-progress-bar" id="audioProgressBar"></div>
+            </div>
+            <div class="audio-time">
+              <span id="currentTime">0:00</span> /
+              <span id="totalTime">0:00</span>
+            </div>
+          </div>
+
+          <div class="service-info">
+            <h3 id="audioServiceTitle" data-key="audio_service_title">
+              Request Audio Experience
+            </h3>
+            <p id="audioServiceDescription" data-key="audio_service_desc">
+              Get a custom audio sample and personal experience with the virtual
+              employee
+            </p>
+          </div>
+
+          <form
+            id="audioServiceForm"
+            action="https://formspree.io/f/xblavrjz"
+            method="POST"
+            onsubmit="submitAudioForm(event)"
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="Audio Experience Request from MyCalls Website"
+            />
+            <input
+              type="hidden"
+              name="service_type"
+              id="audioServiceType"
+              value=""
+            />
+
+            <div class="form-group">
+              <label class="form-label" data-key="form_company"
+                >Company Name *</label
+              >
+              <input
+                type="text"
+                class="form-input"
+                name="companyName"
+                data-key-placeholder="form_company_ph"
+                placeholder="Your company name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-key="form_phone"
+                >Phone Number *</label
+              >
+              <input
+                type="tel"
+                class="form-input"
+                name="phone"
+                placeholder="+966xxxxxxxxx"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-key="form_email">Email *</label>
+              <input
+                type="email"
+                class="form-input"
+                name="email"
+                data-key-placeholder="form_email_ph"
+                placeholder="example@company.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-key="form_person"
+                >Contact Person Name *</label
+              >
+              <input
+                type="text"
+                class="form-input"
+                name="contactPerson"
+                data-key-placeholder="form_person_ph"
+                placeholder="Your full name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-key="form_job">Job Title *</label>
+              <input
+                type="text"
+                class="form-input"
+                name="jobTitle"
+                data-key-placeholder="form_job_ph"
+                placeholder="Manager, Officer, etc"
+                required
+              />
+            </div>
+
+            <button type="submit" class="btn-submit">
+              <span class="btn-text" data-key="btn_request_audio"
+                >Request Audio Experience</span
+              >
+              <div class="loading-spinner"></div>
+            </button>
+          </form>
+        </div>
+
+        <audio id="audioPlayer" preload="metadata"></audio>
+      </div>
+    </div>
+
+    <!-- Mobile Details Modal -->
+    <div class="mobile-details-modal" id="mobileDetailsModal">
+      <div class="mobile-details-content">
+        <button class="mobile-details-close" onclick="closeMobileDetails()">
+          &times;
+        </button>
+        <div class="mobile-details-avatar">
+          <span class="avatar-bg" id="mobileDetailsAvatar"></span>
+        </div>
+        <h3 class="mobile-details-name" id="mobileDetailsName"></h3>
+        <p class="mobile-details-role" id="mobileDetailsRole"></p>
+        <p class="mobile-details-description" id="mobileDetailsDescription"></p>
+        <div class="mobile-details-actions">
+          <button
+            class="team-hire-btn"
+            id="mobileDetailsHireBtn"
+            data-key="btn_hire"
+          >
+            Hire Now
+          </button>
+          <button
+            class="team-add-btn"
+            id="mobileDetailsAddBtn"
+            data-key="btn_add"
+          >
+            Add to Team
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div
+      class="cart-modal-overlay"
+      id="cartModal"
+      onclick="closeCartModal(event)"
+    >
+      <div class="cart-modal-content">
+        <div class="cart-modal-header">
+          <button class="cart-modal-close" onclick="closeCartModal()">
+            &times;
+          </button>
+          <h2 class="cart-modal-title" data-key="cart_title">
+            Your Selected Team
+          </h2>
+          <p class="cart-modal-subtitle" data-key="cart_subtitle">
+            Review selected employees before proceeding
+          </p>
+        </div>
+
+        <div class="cart-modal-body">
+          <div id="cartItems"></div>
+
+          <div class="cart-summary" id="cartSummary" style="display: none">
+            <div class="cart-total">
+              <span data-key="cart_total">Total Selected Employees:</span>
+              <span id="totalEmployees">0</span>
+            </div>
+            <button
+              class="cart-checkout-btn"
+              onclick="proceedToCheckout()"
+              data-key="cart_checkout"
+            >
+              Proceed to Hiring Process
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Service Modal -->
+    <div class="modal-overlay" id="serviceModal" onclick="closeModal(event)">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button class="modal-close" onclick="closeModal()">&times;</button>
+          <h2 class="modal-title" data-key="modal_title">Service Request</h2>
+          <p class="modal-subtitle" data-key="modal_subtitle">
+            Fill in the details and we will contact you within 24 hours
+          </p>
+        </div>
+
+        <div class="modal-body">
+          <div class="service-info" id="serviceInfo">
+            <h3 data-key="modal_service">Selected Service</h3>
+            <p data-key="modal_service_desc">
+              Service information will be displayed here
+            </p>
+          </div>
+
+          <form
+            id="serviceForm"
+            action="https://formspree.io/f/xblavrjz"
+            method="POST"
+            onsubmit="submitForm(event)"
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="New Request from MyCalls Website"
+            />
+            <input
+              type="hidden"
+              name="service_type"
+              id="serviceType"
+              value=""
+            />
+
+            <div class="form-group">
+              <label class="form-label" data-key="form_company"
+                >Company Name *</label
+              >
+              <input
+                type="text"
+                class="form-input"
+                name="companyName"
+                data-key-placeholder="form_company_ph"
+                placeholder="Your company name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-key="form_phone"
+                >Phone Number *</label
+              >
+              <input
+                type="tel"
+                class="form-input"
+                name="phone"
+                placeholder="+966xxxxxxxxx"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-key="form_email">Email *</label>
+              <input
+                type="email"
+                class="form-input"
+                name="email"
+                data-key-placeholder="form_email_ph"
+                placeholder="example@company.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-key="form_person"
+                >Contact Person Name *</label
+              >
+              <input
+                type="text"
+                class="form-input"
+                name="contactPerson"
+                data-key-placeholder="form_person_ph"
+                placeholder="Your full name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-key="form_job">Job Title *</label>
+              <input
+                type="text"
+                class="form-input"
+                name="jobTitle"
+                data-key-placeholder="form_job_ph"
+                placeholder="Manager, Officer, etc"
+                required
+              />
+            </div>
+
+            <button type="submit" class="btn-submit">
+              <span class="btn-text" data-key="btn_submit"
+                >Save and Send Request</span
+              >
+              <div class="loading-spinner"></div>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message">
+      <h3 data-key="success_title">Request Sent Successfully!</h3>
+      <p data-key="success_msg">We will contact you soon</p>
+    </div>
+
+    <!-- Footer -->
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <img src="image/logo-footer.PNG" alt="MyCalls" />
+          </div>
+          <p
+            data-en="Virtual work team with human spirit and advanced artificial intelligence, serving your customers 24 hours in multiple languages, with accuracy and speed, adapting to your company's style from day one as an expert in your field."
+            data-ar="فريق عمل افتراضي بروح بشرية وذكاء اصطناعي متطور، يخدم عملاءك 24 ساعة بلغات متعددة، بدقة وسرعة، ويتأقلم مع أسلوب شركتك من أول يوم كأنه خبير في مجالك."
+          >
+            Virtual work team with human spirit and advanced artificial
+            intelligence, serving your customers 24 hours in multiple languages,
+            with accuracy and speed, adapting to your company's style from day
+            one as an expert in your field.
+          </p>
+          <p>
+            <strong
+              data-en="We save your time, reduce your costs, and increase customer satisfaction"
+              data-ar="نوفر وقتك، نقلل تكاليفك، ونرفع رضا عملاءك"
+              >We save your time, reduce your costs, and increase customer
+              satisfaction</strong
+            >
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h3 data-en="Contact Us" data-ar="تواصل معنا">Contact Us</h3>
+          <p><i class="fas fa-phone"></i> +966590086017</p>
+          <p><i class="fas fa-envelope"></i> mycalls@novayai.com</p>
+          <p>
+            <i class="fas fa-map-marker-alt"></i>
+            <span
+              data-en="Riyadh - Kingdom of Saudi Arabia"
+              data-ar="الرياض- المملكة العربية السعودية"
+              >Riyadh - Kingdom of Saudi Arabia</span
+            >
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h3 data-en="Our Services" data-ar="خدماتنا">Our Services</h3>
+          <ul class="footer-services">
+            <li data-en="Virtual Employees" data-ar="موظفون افتراضيون">
+              Virtual Employees
+            </li>
+            <li data-en="24/7 Customer Service" data-ar="خدمة عملاء 24/7">
+              24/7 Customer Service
+            </li>
+            <li data-en="Multi-language Support" data-ar="دعم متعدد اللغات">
+              Multi-language Support
+            </li>
+            <li data-en="Customized Solutions" data-ar="حلول مخصصة">
+              Customized Solutions
+            </li>
+            <li
+              data-en="Company Systems Integration"
+              data-ar="تكامل مع أنظمة الشركة"
+            >
+              Company Systems Integration
+            </li>
+            <li>
+              <a
+                href="privacy-policy.html"
+                data-en="Privacy Policy"
+                data-ar="سياسة الخصوصية"
+                >Privacy Policy</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          <span
+            data-en="© 2025 MyCalls - All rights reserved to"
+            data-ar="© 2025 جميع الحقوق محفوظة لدى شركة Mycalls"
+            >© 2025 MyCalls - All rights reserved to</span
+          >
+          <a href="https://novayai.com" target="_blank" class="novay-link"
+            >NovayAI</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <!-- Fixed Contact Buttons -->
+    <!-- <div class="fixed-contact">
+      <a href="tel:+966590086017" class="contact-btn phone" title="Call Us">
+        <i class="fas fa-phone"></i>
+      </a>
+      <a
+        href="https://wa.me/966590086017"
+        target="_blank"
+        class="contact-btn whatsapp"
+        title="WhatsApp"
+      >
+        <i class="fab fa-whatsapp"></i>
+      </a>
+    </div> -->
+
+    <!-- External Scripts -->
+    <script src="js/script-index.js"></script>
+    <script
+      defer
+      src="https://app.fastbots.ai/embed.js"
+      data-bot-id="cmfslktwp0806pa1mnb512ibt"
+    ></script>
+  </body>
+</html>

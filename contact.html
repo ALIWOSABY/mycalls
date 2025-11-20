@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="htmlRoot">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title id="pageTitle">MyCalls - Contact Us</title>
+
+    <!-- Fonts -->
+    <!-- IBM Plex Sans Arabic Font for both languages -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style-contact.css" />
+  </head>
+  <body>
+    <!-- Side Strips -->
+    <div class="side-strip left"></div>
+    <div class="side-strip right"></div>
+    <div class="bottom-strip"></div>
+
+    <!-- Background Animation -->
+    <div class="bg-animation">
+      <div class="floating-shape shape-1"></div>
+      <div class="floating-shape shape-2"></div>
+      <div class="floating-shape shape-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div class="header-content">
+        <a href="index.html" class="logo">
+          <img src="image/logo.PNG" alt="MyCalls" />
+        </a>
+
+        <nav class="nav-menu">
+          <a
+            href="index.html"
+            class="nav-item"
+            data-en="Home"
+            data-ar="الرئيسية"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="nav-item"
+            data-en="How it Works"
+            data-ar="كيف يعمل؟"
+            >How it Works</a
+          >
+          <a href="team.html" class="nav-item" data-en="Team" data-ar="الفريق"
+            >Team</a
+          >
+          <a
+            href="features.html"
+            class="nav-item"
+            data-en="Features"
+            data-ar="المزايا"
+            >Features</a
+          >
+          <a
+            href="blog.php"
+            class="nav-item"
+            data-en="MyCalls Space"
+            data-ar="مساحة Mycalls"
+            >MyCalls Space</a
+          >
+          <a
+            href="contact.html"
+            class="nav-item active"
+            data-en="Contact Us"
+            data-ar="تواصل معنا"
+            >Contact Us</a
+          >
+        </nav>
+
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="header-actions">
+          <button class="lang-toggle" id="langToggle">
+            <i class="fas fa-globe"></i>
+            <span id="currentLang">AR</span>
+          </button>
+
+          <button
+            class="header-cta"
+            id="freeTrial"
+            data-en="Try Free Now"
+            data-ar="جرب مجاناً الآن"
+          >
+            Try Free Now
+          </button>
+
+          <button class="cart-btn" id="cartBtn">
+            <i class="fas fa-users cart-icon"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-nav" id="mobileNav">
+        <a
+          href="index.html"
+          class="mobile-nav-item"
+          data-en="Home"
+          data-ar="الرئيسية"
+          >Home</a
+        >
+        <a
+          href="about.html"
+          class="mobile-nav-item"
+          data-en="How it Works"
+          data-ar="كيف يعمل"
+          >How it Works</a
+        >
+        <a
+          href="team.html"
+          class="mobile-nav-item"
+          data-en="Team"
+          data-ar="الفريق"
+          >Team</a
+        >
+        <a
+          href="features.html"
+          class="mobile-nav-item"
+          data-en="Features"
+          data-ar="المزايا"
+          >Features</a
+        >
+        <a
+          href="blog.php"
+          class="mobile-nav-item"
+          data-en="MyCalls Space"
+          data-ar="مساحة Mycalls"
+          >MyCalls Space</a
+        >
+        <a
+          href="contact.html"
+          class="mobile-nav-item active"
+          data-en="Contact Us"
+          data-ar="تواصل معنا"
+          >Contact Us</a
+        >
+        <button
+          class="mobile-nav-item mobile-cta"
+          id="freeTrialMobile"
+          data-en="Try Free Now"
+          data-ar="جرب مجاناً الآن"
+        >
+          Try Free Now
+        </button>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Page Header -->
+      <section class="page-header">
+        <h1 class="page-title" data-en="Contact Us" data-ar="تواصل معنا">
+          Contact Us
+        </h1>
+        <p
+          class="page-subtitle"
+          data-en="We are here to help you every step of the way. Contact us and we will respond as soon as possible"
+          data-ar="نحن هنا لمساعدتك في كل خطوة. تواصل معنا وسنقوم بالرد عليك في أسرع وقت ممكن"
+        >
+          We are here to help you every step of the way. Contact us and we will
+          respond as soon as possible
+        </p>
+      </section>
+
+      <!-- Quick Actions -->
+      <section class="quick-actions">
+        <h2
+          class="section-title"
+          data-en="Quick Actions"
+          data-ar="إجراءات سريعة"
+        >
+          Quick Actions
+        </h2>
+        <div class="actions-grid">
+          <div class="action-card">
+            <div class="action-icon">
+              <i class="fas fa-play-circle"></i>
+            </div>
+            <h3
+              class="action-title"
+              data-en="Free Trial"
+              data-ar="تجربة مجانية"
+            >
+              Free Trial
+            </h3>
+            <p
+              class="action-description"
+              data-en="Start your free trial and discover the power of our virtual team"
+              data-ar="ابدأ تجربتك المجانية واكتشف قوة فريقنا الافتراضي"
+            >
+              Start your free trial and discover the power of our virtual team
+            </p>
+            <button
+              class="action-btn"
+              onclick="openServiceModal('Free Trial', 'Request Free Trial')"
+              data-en="Start Trial"
+              data-ar="ابدأ التجربة"
+            >
+              Start Trial
+            </button>
+          </div>
+
+          <div class="action-card">
+            <div class="action-icon">
+              <i class="fas fa-comments"></i>
+            </div>
+            <h3
+              class="action-title"
+              data-en="Free Consultation"
+              data-ar="استشارة مجانية"
+            >
+              Free Consultation
+            </h3>
+            <p
+              class="action-description"
+              data-en="Get a customized consultation from our experts to determine the best solutions for your company"
+              data-ar="احصل على استشارة مخصصة من خبرائنا لتحديد أفضل الحلول لشركتك"
+            >
+              Get a customized consultation from our experts to determine the
+              best solutions for your company
+            </p>
+            <button
+              class="action-btn secondary"
+              onclick="openServiceModal('Free Consultation', 'Request Free Consultation with MyCalls Experts')"
+              data-en="Book Consultation"
+              data-ar="احجز استشارة"
+            >
+              Book Consultation
+            </button>
+          </div>
+
+          <div class="action-card">
+            <div class="action-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <h3
+              class="action-title"
+              data-en="Instant Call"
+              data-ar="مكالمة فورية"
+            >
+              Instant Call
+            </h3>
+            <p
+              class="action-description"
+              data-en="Talk to one of our representatives now to get instant answers to your inquiries"
+              data-ar="تحدث مع أحد ممثلينا الآن للحصول على إجابات فورية لاستفساراتك"
+            >
+              Talk to one of our representatives now to get instant answers to
+              your inquiries
+            </p>
+            <button
+              class="action-btn"
+              onclick="window.open('tel:+966590086017', '_self')"
+              data-en="Call Now"
+              data-ar="اتصل الآن"
+            >
+              Call Now
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Content -->
+      <section class="contact-content">
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h2
+            class="section-title"
+            data-en="Contact Information"
+            data-ar="معلومات التواصل"
+          >
+            Contact Information
+          </h2>
+
+          <div class="contact-methods">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h3 data-en="Phone" data-ar="الهاتف">Phone</h3>
+                <p><a href="tel:+966590086017">+966590086017</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h3 data-en="Email" data-ar="البريد الإلكتروني">Email</h3>
+                <p>
+                  <a href="mailto:mycalls@novayai.com">mycalls@novayai.com</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-details">
+                <h3 data-en="Location" data-ar="الموقع">Location</h3>
+                <p
+                  data-en="King Abdulaziz Road - Al Arid District - Super Office<br />Second Floor - Office (2A)<br />Saudi Arabia - Riyadh"
+                  data-ar="طريق الملك عبد العزيز – حي العارض – مكتب سوبر<br />الدور الثاني – مكتب (2أ)<br />المملكة العربية السعودية - الرياض"
+                >
+                  King Abdulaziz Road - Al Arid District - Super Office<br />Second
+                  Floor - Office (2A)<br />Saudi Arabia - Riyadh
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="contact-details">
+                <h3 data-en="Working Hours" data-ar="ساعات العمل">
+                  Working Hours
+                </h3>
+                <p
+                  data-en="Saturday - Thursday: 8:00 AM - 5:00 PM<br />Friday: Closed"
+                  data-ar="السبت - الخميس: 8:00 ص - 5:00 م<br />الجمعة: مغلق"
+                >
+                  Saturday - Thursday: 8:00 AM - 5:00 PM<br />Friday: Closed
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-media">
+            <h3 data-en="Follow Us" data-ar="تابعنا على">Follow Us</h3>
+            <div class="social-links">
+              <!-- LinkedIn -->
+              <a
+                href="https://www.linkedin.com/company/mycallsai/?viewAsMember=true"
+                class="social-link"
+                title="LinkedIn"
+                target="_blank"
+              >
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+
+              <!-- Twitter/X -->
+              <a
+                href="https://x.com/MyCallsAI"
+                class="social-link"
+                title="Twitter/X"
+                target="_blank"
+              >
+                <i class="fab fa-x-twitter"></i>
+              </a>
+
+              <!-- TikTok -->
+              <a
+                href="https://www.tiktok.com/@mycalls0?_t=ZS-8zYX2ghFCel&_r=1"
+                class="social-link"
+                title="TikTok"
+                target="_blank"
+              >
+                <i class="fab fa-tiktok"></i>
+              </a>
+
+              <!-- Instagram -->
+              <a
+                href="https://www.instagram.com/mycallsai/"
+                class="social-link"
+                title="Instagram"
+                target="_blank"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+
+              <!-- Facebook -->
+              <a
+                href="https://www.facebook.com/profile.php?id=61579205763498"
+                class="social-link"
+                title="Facebook"
+                target="_blank"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+
+              <!-- Snapchat -->
+              <a
+                href="https://www.snapchat.com/@mycalls.novayai?share_id=NCWd0_C50Sc&locale=ar-AA"
+                class="social-link"
+                title="Snapchat"
+                target="_blank"
+              >
+                <i class="fab fa-snapchat-ghost"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <h2 class="section-title" data-en="Send Message" data-ar="أرسل رسالة">
+            Send Message
+          </h2>
+          <form
+            id="contactForm"
+            action="https://formspree.io/f/xblavrjz"
+            method="POST"
+          >
+            <!-- Formspree Hidden Fields -->
+            <input
+              type="hidden"
+              name="_subject"
+              value="New Message from MyCalls Website - Contact Page"
+            />
+            <input
+              type="hidden"
+              name="_replyto"
+              value="ahmedyousef2003@gmail.com"
+            />
+            <input
+              type="hidden"
+              name="_next"
+              value="https://yourwebsite.com/thank-you"
+            />
+            <input type="hidden" name="_captcha" value="false" />
+
+            <div class="form-group">
+              <label
+                class="form-label"
+                data-en="Full Name *"
+                data-ar="الاسم الكامل *"
+                >Full Name *</label
+              >
+              <input
+                type="text"
+                class="form-input"
+                id="fullName"
+                name="full_name"
+                data-en-placeholder="Your Full Name"
+                data-ar-placeholder="اسمك الكامل"
+                placeholder="Your Full Name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label
+                class="form-label"
+                data-en="Email Address *"
+                data-ar="البريد الإلكتروني *"
+                >Email Address *</label
+              >
+              <input
+                type="email"
+                class="form-input"
+                id="contactEmail"
+                name="email"
+                data-en-placeholder="example@company.com"
+                data-ar-placeholder="example@company.com"
+                placeholder="example@company.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label
+                class="form-label"
+                data-en="Phone Number *"
+                data-ar="رقم الهاتف *"
+                >Phone Number *</label
+              >
+              <input
+                type="tel"
+                class="form-input"
+                id="contactPhone"
+                name="phone"
+                data-en-placeholder="+1xxxxxxxxx"
+                data-ar-placeholder="+966xxxxxxxxx"
+                placeholder="+1xxxxxxxxx"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label
+                class="form-label"
+                data-en="Inquiry Type *"
+                data-ar="نوع الاستفسار *"
+                >Inquiry Type *</label
+              >
+              <select
+                class="form-select"
+                id="inquiryType"
+                name="inquiry_type"
+                required
+              >
+                <option
+                  value=""
+                  data-en="Choose inquiry type"
+                  data-ar="اختر نوع الاستفسار"
+                >
+                  Choose inquiry type
+                </option>
+                <option
+                  value="general"
+                  data-en="General Inquiry"
+                  data-ar="استفسار عام"
+                >
+                  General Inquiry
+                </option>
+                <option
+                  value="sales"
+                  data-en="Sales and Pricing"
+                  data-ar="المبيعات والأسعار"
+                >
+                  Sales and Pricing
+                </option>
+                <option
+                  value="support"
+                  data-en="Technical Support"
+                  data-ar="الدعم الفني"
+                >
+                  Technical Support
+                </option>
+                <option
+                  value="partnership"
+                  data-en="Partnerships and Cooperation"
+                  data-ar="الشراكات والتعاون"
+                >
+                  Partnerships and Cooperation
+                </option>
+                <option
+                  value="complaint"
+                  data-en="Complaint or Suggestion"
+                  data-ar="شكوى أو اقتراح"
+                >
+                  Complaint or Suggestion
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" data-en="Message *" data-ar="الرسالة *"
+                >Message *</label
+              >
+              <textarea
+                class="form-textarea"
+                id="contactMessage"
+                name="message"
+                data-en-placeholder="Write your message here..."
+                data-ar-placeholder="اكتب رسالتك هنا..."
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submitBtn">
+              <span
+                class="btn-text"
+                data-en="Send Message"
+                data-ar="إرسال الرسالة"
+                >Send Message</span
+              >
+              <div class="loading-spinner" style="display: none">
+                <div class="spinner"></div>
+              </div>
+            </button>
+          </form>
+
+          <div class="contact-success" id="contactSuccess">
+            <h3
+              data-en="Your message has been sent successfully!"
+              data-ar="تم إرسال رسالتك بنجاح!"
+            >
+              Your message has been sent successfully!
+            </h3>
+            <p
+              data-en="We will contact you within 24 hours."
+              data-ar="سنتواصل معك خلال 24 ساعة."
+            >
+              We will contact you within 24 hours.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Office Hours -->
+      <section class="office-hours">
+        <h2
+          class="section-title"
+          data-en="Customer Service Hours"
+          data-ar="ساعات خدمة العملاء"
+        >
+          Customer Service Hours
+        </h2>
+        <div class="hours-grid">
+          <div class="hours-item">
+            <div
+              class="hours-day"
+              data-en="Saturday - Thursday"
+              data-ar="السبت - الخميس"
+            >
+              Saturday - Thursday
+            </div>
+            <div
+              class="hours-time"
+              data-en="8:00 AM - 5:00 PM"
+              data-ar="8:00 صباحاً - 5:00 مساءً"
+            >
+              8:00 AM - 5:00 PM
+            </div>
+          </div>
+          <div class="hours-item">
+            <div class="hours-day" data-en="Friday" data-ar="الجمعة">
+              Friday
+            </div>
+            <div class="hours-time" data-en="Closed" data-ar="مغلق">Closed</div>
+          </div>
+          <div class="hours-item">
+            <div
+              class="hours-day"
+              data-en="Emergency Service"
+              data-ar="خدمة طوارئ"
+            >
+              Emergency Service
+            </div>
+            <div
+              class="hours-time"
+              data-en="24/7 via Email"
+              data-ar="24/7 عبر البريد الإلكتروني"
+            >
+              24/7 via Email
+            </div>
+          </div>
+        </div>
+        <p
+          class="office-note"
+          data-en="Our virtual employees work 24/7, but our human support team is available during the times mentioned above"
+          data-ar="موظفونا الافتراضيون يعملون 24/7، لكن فريق الدعم البشري متاح في الأوقات المذكورة أعلاه"
+        >
+          Our virtual employees work 24/7, but our human support team is
+          available during the times mentioned above
+        </p>
+      </section>
+    </main>
+
+    <!-- Service Modal -->
+    <div class="modal-overlay" id="serviceModal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button class="modal-close">&times;</button>
+          <h2 class="modal-title" data-en="Service Request" data-ar="طلب خدمة">
+            Service Request
+          </h2>
+          <p
+            class="modal-subtitle"
+            data-en="Fill in the following details and we will contact you within 24 hours"
+            data-ar="املأ البيانات التالية وسنتواصل معك خلال 24 ساعة"
+          >
+            Fill in the following details and we will contact you within 24
+            hours
+          </p>
+        </div>
+
+        <div class="modal-body">
+          <div class="service-info" id="selectedService">
+            <!-- Service information will be updated dynamically -->
+          </div>
+
+          <form
+            id="serviceForm"
+            action="https://formspree.io/f/xblavrjz"
+            method="POST"
+          >
+            <!-- Formspree Hidden Fields -->
+            <input
+              type="hidden"
+              name="_subject"
+              value="New Service Request from MyCalls Website"
+            />
+            <input
+              type="hidden"
+              name="_replyto"
+              value="ahmedyousef2003@gmail.com"
+            />
+            <input
+              type="hidden"
+              name="_next"
+              value="https://yourwebsite.com/thank-you"
+            />
+            <input type="hidden" name="_captcha" value="false" />
+            <input
+              type="hidden"
+              name="service_type"
+              id="hiddenServiceType"
+              value=""
+            />
+
+            <div class="form-group">
+              <label
+                class="form-label"
+                data-en="Company Name *"
+                data-ar="اسم الشركة *"
+                >Company Name *</label
+              >
+              <input
+                type="text"
+                class="form-input"
+                id="companyName"
+                name="company_name"
+                data-en-placeholder="Your Company Name"
+                data-ar-placeholder="اسم شركتك"
+                placeholder="Your Company Name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label
+                class="form-label"
+                data-en="Phone Number *"
+                data-ar="رقم الهاتف *"
+                >Phone Number *</label
+              >
+              <input
+                type="tel"
+                class="form-input"
+                id="phoneNumber"
+                name="phone_number"
+                data-en-placeholder="+1xxxxxxxxx"
+                data-ar-placeholder="+966xxxxxxxxx"
+                placeholder="+1xxxxxxxxx"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label
+                class="form-label"
+                data-en="Email Address *"
+                data-ar="البريد الإلكتروني *"
+                >Email Address *</label
+              >
+              <input
+                type="email"
+                class="form-input"
+                id="email"
+                name="email"
+                data-en-placeholder="example@company.com"
+                data-ar-placeholder="example@company.com"
+                placeholder="example@company.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label
+                class="form-label"
+                data-en="Contact Person Name *"
+                data-ar="اسم الشخص المسؤول *"
+                >Contact Person Name *</label
+              >
+              <input
+                type="text"
+                class="form-input"
+                id="contactPerson"
+                name="contact_person"
+                data-en-placeholder="Your Full Name"
+                data-ar-placeholder="اسمك الكامل"
+                placeholder="Your Full Name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label
+                class="form-label"
+                data-en="Job Title *"
+                data-ar="الوظيفة *"
+                >Job Title *</label
+              >
+              <input
+                type="text"
+                class="form-input"
+                id="jobTitle"
+                name="job_title"
+                data-en-placeholder="Manager, Director, etc."
+                data-ar-placeholder="مدير، مسؤول، إلخ"
+                placeholder="Manager, Director, etc."
+                required
+              />
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">
+                <span
+                  class="btn-text"
+                  data-en="Save Data and Send Request"
+                  data-ar="حفظ البيانات وإرسال الطلب"
+                  >Save Data and Send Request</span
+                >
+                <div class="loading-spinner" style="display: none">
+                  <div class="spinner"></div>
+                </div>
+              </button>
+              <button
+                type="button"
+                class="btn-secondary"
+                onclick="closeModal()"
+                data-en="Cancel"
+                data-ar="إلغاء"
+              >
+                Cancel
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal-overlay" id="cartModal">
+      <div class="cart-modal-content">
+        <div class="cart-modal-header">
+          <button class="cart-modal-close">&times;</button>
+          <h2
+            class="cart-modal-title"
+            data-en="Your Selected Team"
+            data-ar="فريقك المختار"
+          >
+            Your Selected Team
+          </h2>
+          <p
+            class="cart-modal-subtitle"
+            data-en="Review selected employees before proceeding"
+            data-ar="مراجعة الموظفين المختارين قبل المتابعة"
+          >
+            Review selected employees before proceeding
+          </p>
+        </div>
+
+        <div class="cart-modal-body">
+          <div class="cart-empty">
+            <div class="cart-empty-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3
+              data-en="No employees selected yet"
+              data-ar="لا توجد موظفين مختارين بعد"
+            >
+              No employees selected yet
+            </h3>
+            <p
+              data-en="Visit our team page to select virtual employees"
+              data-ar="زر صفحة الفريق لاختيار الموظفين الافتراضيين"
+            >
+              Visit our team page to select virtual employees
+            </p>
+            <a
+              href="team.html"
+              class="btn-primary"
+              data-en="View Team"
+              data-ar="عرض الفريق"
+            >
+              View Team
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message" style="display: none">
+      <h3
+        data-en="Your request has been sent successfully!"
+        data-ar="تم إرسال طلبك بنجاح!"
+      >
+        Your request has been sent successfully!
+      </h3>
+      <p data-en="We will contact you soon" data-ar="سنتواصل معك قريباً">
+        We will contact you soon
+      </p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <img src="image/logo-footer.PNG" alt="MyCalls" />
+          </div>
+          <p
+            data-en="Virtual work team with human spirit and advanced artificial intelligence, serving your customers 24 hours in multiple languages, with accuracy and speed, adapting to your company's style from day one as an expert in your field."
+            data-ar="فريق عمل افتراضي بروح بشرية وذكاء اصطناعي متطور، يخدم عملاءك 24 ساعة بلغات متعددة، بدقة وسرعة، ويتأقلم مع أسلوب شركتك من أول يوم كأنه خبير في مجالك."
+          >
+            Virtual work team with human spirit and advanced artificial
+            intelligence, serving your customers 24 hours in multiple languages,
+            with accuracy and speed, adapting to your company's style from day
+            one as an expert in your field.
+          </p>
+          <p>
+            <strong
+              data-en="We save your time, reduce your costs, and increase customer satisfaction"
+              data-ar="نوفر وقتك، نقلل تكاليفك، ونرفع رضا عملاءك"
+              >We save your time, reduce your costs, and increase customer
+              satisfaction</strong
+            >
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h3 data-en="Contact Us" data-ar="تواصل معنا">Contact Us</h3>
+          <p><i class="fas fa-phone"></i> +966590086017</p>
+          <p><i class="fas fa-envelope"></i> mycalls@novayai.com</p>
+          <p>
+            <i class="fas fa-map-marker-alt"></i>
+            <span
+              data-en="Riyadh - Kingdom of Saudi Arabia"
+              data-ar="الرياض- المملكة العربية السعودية"
+              >Riyadh - Kingdom of Saudi Arabia</span
+            >
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h3 data-en="Our Services" data-ar="خدماتنا">Our Services</h3>
+          <ul class="footer-services">
+            <li
+              data-en="Smart Virtual Employees"
+              data-ar="موظفون افتراضيون ذكيون"
+            >
+              Smart Virtual Employees
+            </li>
+            <li data-en="24/7 Customer Service" data-ar="خدمة عملاء 24/7">
+              24/7 Customer Service
+            </li>
+            <li data-en="Multi-language Support" data-ar="دعم متعدد اللغات">
+              Multi-language Support
+            </li>
+            <li
+              data-en="Customized Company Solutions"
+              data-ar="حلول مخصصة للشركات"
+            >
+              Customized Company Solutions
+            </li>
+            <li
+              data-en="Company Systems Integration"
+              data-ar="تكامل مع أنظمة الشركة"
+            >
+              Company Systems Integration
+            </li>
+            <li
+              data-en="Advanced Data Analysis"
+              data-ar="تحليل البيانات المتقدم"
+            >
+              Advanced Data Analysis
+            </li>
+            <li
+              data-en="Advanced Security and Privacy"
+              data-ar="أمان وخصوصية متطورة"
+            >
+              Advanced Security and Privacy
+            </li>
+            <li>
+              <a
+                href="privacy-policy.html"
+                data-en="Privacy Policy"
+                data-ar="سياسة الخصوصية"
+                >Privacy Policy</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p
+          data-en="© 2025 MyCalls - All rights reserved to"
+          data-ar="© 2025 جميع الحقوق محفوظة لدى شركة Mycalls"
+        >
+          © 2025 MyCalls - All rights reserved to
+        </p>
+        <a href="https://novayai.com" target="_blank" class="novay-link"
+          >NovayAI</a
+        >
+      </div>
+    </footer>
+
+    <!-- External Scripts -->
+    <script src="js/script-contact.js"></script>
+    <script
+      defer
+      src="https://app.fastbots.ai/embed.js"
+      data-bot-id="cmfslktwp0806pa1mnb512ibt"
+    ></script>
+  </body>
+</html>
